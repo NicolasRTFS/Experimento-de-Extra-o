@@ -1,0 +1,232 @@
+{
+  "data_hora_inicio": "2026-12-01T16:54:19-03:00",
+  "data_hora_fim": "2026-12-01T18:21:29-03:00",
+  "duracao_execucao_segundos": 5230.886,
+  "numero_execucao": 1,
+  "modelo": "qwen2.5:7b",
+  "ollama_host": "https://ollama.ceos.ufsc.br",
+  "arquivo_entrada": "/home/100000001222400/Documents/Extracao-teste/llm/PopulacaoMP - Extracao.tsv",
+  "arquivo_gabarito": "/home/100000001222400/Documents/Extracao-teste/llm/PopulacaoMP - ExtracaoCorrigida.tsv",
+  "fracao_solicitada": 0.8,
+  "amostra_solicitada": null,
+  "semente_amostragem": 42,
+  "celulas_criterios": "K12:K20",
+  "criterios_utilizados": [
+    "Critérios utilizados:",
+    "1 - Toda máquina que realize algum trabalho de construção civil ou agricola será considerada máquinas pesadas",
+    "2 - Caminhões e veículos leves não são considerados máquinas pesadas",
+    "3 - Sendo máquina pesada mas não tendo classe definida, deve ser considerada Trator Agrícola",
+    "4 - Fresadoras são consideradas Rolos Compactadores",
+    "5 - Dados não identificados explicitamente podem ser retirados dos códigos de Chassi (Códigos identificados como \"Série\" na maior parte das vezes são códigos de configuração/versão comercial (SKU) daquela máquina na fábrica).",
+    "6 - Marcas podem ser inferidas através de Modelos",
+    "7 - Modelo não é inferido pelo Chassi (Discutível)",
+    "8 - Nomes de Marca que aparecem diretamente na descrição tem prioridade sobre a marca indicada no Chassi"
+  ],
+  "registros_avaliados": 1178,
+  "respostas_validas": 338,
+  "respostas_invalidas": 840,
+  "erros_requisicao": 0,
+  "linhas_totalmente_corretas": 3,
+  "acuracia_linha_completa": 0.0025466893039049238,
+  "metricas_por_campo": {
+    "Categoria": {
+      "acuracia_exata": 0.2775891341256367,
+      "acuracia_normalizada": 0.2775891341256367,
+      "acertos_exatos": 327,
+      "referencias_preenchidas": 1178,
+      "previsoes_preenchidas": 338,
+      "precisao_presenca": 1.0,
+      "recall_presenca": 0.2869269949066214,
+      "f1_presenca": 0.44591029023746703,
+      "precisao_valor_exato": 0.9674556213017751,
+      "recall_valor_exato": 0.2775891341256367,
+      "f1_valor_exato": 0.4313984168865435
+    },
+    "Marca": {
+      "acuracia_exata": 0.40407470288624786,
+      "acuracia_normalizada": 0.40407470288624786,
+      "acertos_exatos": 476,
+      "referencias_preenchidas": 894,
+      "previsoes_preenchidas": 328,
+      "precisao_presenca": 0.9725609756097561,
+      "recall_presenca": 0.3568232662192394,
+      "f1_presenca": 0.5220949263502456,
+      "precisao_valor_exato": 0.6128048780487805,
+      "recall_valor_exato": 0.22483221476510068,
+      "f1_valor_exato": 0.32896890343698854
+    },
+    "Modelo": {
+      "acuracia_exata": 0.4932088285229202,
+      "acuracia_normalizada": 0.4932088285229202,
+      "acertos_exatos": 581,
+      "referencias_preenchidas": 821,
+      "previsoes_preenchidas": 325,
+      "precisao_presenca": 0.963076923076923,
+      "recall_presenca": 0.3812423873325213,
+      "f1_presenca": 0.5462478184991273,
+      "precisao_valor_exato": 0.7261538461538461,
+      "recall_valor_exato": 0.2874543239951279,
+      "f1_valor_exato": 0.41186736474694585
+    },
+    "Ano": {
+      "acuracia_exata": 0.6018675721561969,
+      "acuracia_normalizada": 0.6018675721561969,
+      "acertos_exatos": 709,
+      "referencias_preenchidas": 590,
+      "previsoes_preenchidas": 142,
+      "precisao_presenca": 0.9366197183098591,
+      "recall_presenca": 0.22542372881355932,
+      "f1_presenca": 0.3633879781420765,
+      "precisao_valor_exato": 0.9154929577464789,
+      "recall_valor_exato": 0.22033898305084745,
+      "f1_valor_exato": 0.3551912568306011
+    },
+    "Estado de uso": {
+      "acuracia_exata": 0.8514431239388794,
+      "acuracia_normalizada": 0.8514431239388794,
+      "acertos_exatos": 1003,
+      "referencias_preenchidas": 156,
+      "previsoes_preenchidas": 141,
+      "precisao_presenca": 0.4326241134751773,
+      "recall_presenca": 0.391025641025641,
+      "f1_presenca": 0.4107744107744108,
+      "precisao_valor_exato": 0.4326241134751773,
+      "recall_valor_exato": 0.391025641025641,
+      "f1_valor_exato": 0.4107744107744108
+    },
+    "Chassi": {
+      "acuracia_exata": 0.6086587436332768,
+      "acuracia_normalizada": 0.6086587436332768,
+      "acertos_exatos": 717,
+      "referencias_preenchidas": 443,
+      "previsoes_preenchidas": 147,
+      "precisao_presenca": 0.4421768707482993,
+      "recall_presenca": 0.14672686230248308,
+      "f1_presenca": 0.22033898305084748,
+      "precisao_valor_exato": 0.43537414965986393,
+      "recall_valor_exato": 0.14446952595936793,
+      "f1_valor_exato": 0.21694915254237285
+    },
+    "Motor": {
+      "acuracia_exata": 0.9125636672325976,
+      "acuracia_normalizada": 0.9125636672325976,
+      "acertos_exatos": 1075,
+      "referencias_preenchidas": 122,
+      "previsoes_preenchidas": 47,
+      "precisao_presenca": 0.7021276595744681,
+      "recall_presenca": 0.27049180327868855,
+      "f1_presenca": 0.3905325443786983,
+      "precisao_valor_exato": 0.7021276595744681,
+      "recall_valor_exato": 0.27049180327868855,
+      "f1_valor_exato": 0.3905325443786983
+    },
+    "Numero_serie": {
+      "acuracia_exata": 0.599320882852292,
+      "acuracia_normalizada": 0.599320882852292,
+      "acertos_exatos": 706,
+      "referencias_preenchidas": 449,
+      "previsoes_preenchidas": 60,
+      "precisao_presenca": 0.6166666666666667,
+      "recall_presenca": 0.08240534521158129,
+      "f1_presenca": 0.1453831041257367,
+      "precisao_valor_exato": 0.0,
+      "recall_valor_exato": 0.0,
+      "f1_valor_exato": 0.0
+    },
+    "Dados_inferidos": {
+      "acuracia_exata": 0.03225806451612903,
+      "acuracia_normalizada": 0.03225806451612903,
+      "acertos_exatos": 38,
+      "referencias_preenchidas": 1178,
+      "previsoes_preenchidas": 338,
+      "precisao_presenca": 1.0,
+      "recall_presenca": 0.2869269949066214,
+      "f1_presenca": 0.44591029023746703,
+      "precisao_valor_exato": 0.11242603550295859,
+      "recall_valor_exato": 0.03225806451612903,
+      "f1_valor_exato": 0.05013192612137204
+    }
+  },
+  "relatorio_categoria": {
+    "Retroescavadeira": {
+      "precision": 0.9259259259259259,
+      "recall": 0.09225092250922509,
+      "f1-score": 0.16778523489932887,
+      "support": 271.0
+    },
+    "Trator Agricola": {
+      "precision": 0.9655172413793104,
+      "recall": 0.5622489959839357,
+      "f1-score": 0.7106598984771574,
+      "support": 249.0
+    },
+    "Escavadeira": {
+      "precision": 1.0,
+      "recall": 0.16111111111111112,
+      "f1-score": 0.27751196172248804,
+      "support": 180.0
+    },
+    "Pa Carregadeira": {
+      "precision": 0.9848484848484849,
+      "recall": 0.4513888888888889,
+      "f1-score": 0.6190476190476191,
+      "support": 144.0
+    },
+    "Rolo Compactador": {
+      "precision": 0.9130434782608695,
+      "recall": 0.16153846153846155,
+      "f1-score": 0.27450980392156865,
+      "support": 130.0
+    },
+    "Motoniveladoras e Patrols": {
+      "precision": 0.9714285714285714,
+      "recall": 0.2764227642276423,
+      "f1-score": 0.43037974683544306,
+      "support": 123.0
+    },
+    "Trator de Esteira": {
+      "precision": 1.0,
+      "recall": 0.2926829268292683,
+      "f1-score": 0.4528301886792453,
+      "support": 41.0
+    },
+    "-": {
+      "precision": 1.0,
+      "recall": 0.025,
+      "f1-score": 0.04878048780487805,
+      "support": 40.0
+    },
+    "__ERRO__": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "accuracy": 0.2775891341256367,
+    "macro avg": {
+      "precision": 0.8623070779825736,
+      "recall": 0.2247382301209481,
+      "f1-score": 0.3312783268208587,
+      "support": 1178.0
+    },
+    "weighted avg": {
+      "precision": 0.9612387668142472,
+      "recall": 0.2775891341256367,
+      "f1-score": 0.3995410562394252,
+      "support": 1178.0
+    }
+  },
+  "tempo_total_requisicoes_segundos": 5227.223438788555,
+  "tempo_medio_por_item_segundos": 4.437371340227975,
+  "tokens_entrada": 2610045,
+  "tokens_saida": 267615,
+  "tokens_total": 2877660,
+  "arquivos_gerados": [
+    "/home/100000001222400/Documents/Extracao-teste/llm/results_llm/ExtracaoAvaliacao1-qwen2_5_7b_resultados.csv",
+    "/home/100000001222400/Documents/Extracao-teste/llm/results_llm/ExtracaoAvaliacao1-qwen2_5_7b_matriz_categoria.csv",
+    "/home/100000001222400/Documents/Extracao-teste/llm/results_llm/ExtracaoAvaliacao1-qwen2_5_7b_metricas.json"
+  ],
+  "f1_categoria_micro": 0.2775891341256367,
+  "f1_categoria_macro": 0.3312783268208587,
+  "f1_categoria_ponderado": 0.3995410562394252
+}
